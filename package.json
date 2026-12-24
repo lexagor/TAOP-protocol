@@ -115,7 +115,7 @@
     "undici": "^6.28.0",
     "uuid": "^11.1.1",
     "proxy-addr": "^2.0.8",
-    "axios": "^1.20.0",
+    "axios": "^1.23.0",
     "handlebars": "^4.7.10",
     "source-map-js": "^1.2.2",
     "http-cache-semantics": "^4.3.0",
