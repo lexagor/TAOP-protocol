@@ -12,6 +12,6 @@
   },
   "dependencies": {
     "@taopp/sdk": "^0.3.0",
-    "ethers": "^6.13.5"
+    "ethers": "^6.18.0"
   }
 }
